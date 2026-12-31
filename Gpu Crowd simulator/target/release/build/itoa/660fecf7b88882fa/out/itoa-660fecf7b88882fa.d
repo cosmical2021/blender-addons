@@ -1,0 +1,8 @@
+C:\DATA\Blender tools\Gpu Crowd simulator\target\release\build\itoa/660fecf7b88882fa\out\itoa-660fecf7b88882fa.d: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\u128_ext.rs
+
+C:\DATA\Blender tools\Gpu Crowd simulator\target\release\build\itoa/660fecf7b88882fa\out\libitoa-660fecf7b88882fa.rlib: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\u128_ext.rs
+
+C:\DATA\Blender tools\Gpu Crowd simulator\target\release\build\itoa/660fecf7b88882fa\out\libitoa-660fecf7b88882fa.rmeta: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\u128_ext.rs
+
+C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\lib.rs:
+C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\itoa-1.0.19\src\u128_ext.rs:

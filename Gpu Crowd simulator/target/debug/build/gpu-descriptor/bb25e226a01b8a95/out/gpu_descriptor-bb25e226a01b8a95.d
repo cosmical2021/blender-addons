@@ -1,0 +1,6 @@
+C:\DATA\Blender tools\Gpu Crowd simulator\target\debug\build\gpu-descriptor/bb25e226a01b8a95\out\gpu_descriptor-bb25e226a01b8a95.d: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-0.2.4\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-0.2.4\src\allocator.rs
+
+C:\DATA\Blender tools\Gpu Crowd simulator\target\debug\build\gpu-descriptor/bb25e226a01b8a95\out\libgpu_descriptor-bb25e226a01b8a95.rmeta: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-0.2.4\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-0.2.4\src\allocator.rs
+
+C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-0.2.4\src\lib.rs:
+C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\gpu-descriptor-0.2.4\src\allocator.rs:

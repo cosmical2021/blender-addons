@@ -1,0 +1,8 @@
+C:\DATA\Blender tools\Gpu Crowd simulator\target\release\build\pollster/3aafce715b3473ea\out\pollster-3aafce715b3473ea.d: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\../README.md
+
+C:\DATA\Blender tools\Gpu Crowd simulator\target\release\build\pollster/3aafce715b3473ea\out\libpollster-3aafce715b3473ea.rlib: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\../README.md
+
+C:\DATA\Blender tools\Gpu Crowd simulator\target\release\build\pollster/3aafce715b3473ea\out\libpollster-3aafce715b3473ea.rmeta: C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\lib.rs C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\../README.md
+
+C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\lib.rs:
+C:\Users\Juha\ Mukari\.copilot\session-state\9eb0bf5a-64d8-4b5c-8893-99c11483531e\files\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\pollster-0.3.0\src\../README.md:
